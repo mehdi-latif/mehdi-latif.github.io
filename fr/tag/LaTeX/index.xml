@@ -3,25 +3,18 @@
 &lt;li>Les exemples et animations présents sur cette page sont publiés avec l&amp;rsquo;autorisation de Madame
 &lt;a href="https://www.ec-nantes.fr/version-francaise/annuaire/francoise-foucher" target="_blank" rel="noopener">Françoise Foucher&lt;/a>, responsable du cours de &lt;em>Mathématiques pour l&amp;rsquo;ingénieur&lt;/em> à l&amp;rsquo;ECN;&lt;/li>
 &lt;li>Sur cette page, il n&amp;rsquo;y aura pas de théorie, juste des jolies figures associées à des exercices de travaux pratiques.&lt;/li>
-&lt;li>&lt;strong>Mes remerciements vont à
-&lt;a href="https://bpascal-fr.github.io/" target="_blank" rel="noopener">Barbara Pascal&lt;/a>&lt;/strong> pour m&amp;rsquo;avoir donné le code qui m&amp;rsquo;a permis de générer ces animations ;)&lt;/li>
 &lt;/ul>
 &lt;h2 id="exemples-proposés">Exemples proposés:&lt;/h2>
 &lt;ol>
 &lt;li>
-&lt;a href="#optim_rl">Optimisation par recherche linéaire&lt;/a>;&lt;/li>
-&lt;li>
 &lt;a href="#optim_lin">Optimisation linéaire sous contraintes&lt;/a>;&lt;/li>
+&lt;li>
+&lt;a href="#optim_rl">Optimisation par recherche linéaire&lt;/a>;&lt;/li>
 &lt;li>
 &lt;a href="#simu_proba">Simulations de lois de probabilité et convergence des variables aléatoires&lt;/a>;&lt;/li>
 &lt;li>
 &lt;a href="#stat_inf">Inférence statistiques&lt;/a>.&lt;/li>
 &lt;/ol>
-&lt;hr>
-&lt;h1 id="optimisation-par-recherche-linéaire--a-nameoptim_rla">Optimisation par recherche linéaire: &lt;a name="optim_rl">&lt;/a>&lt;/h1>
-&lt;p>Faire une ref vers le Nocedal&lt;/p>
-&lt;h2 id="optimisation-libre--a-nameoptim_rl_wocstra">Optimisation libre: &lt;a name="optim_rl_wocstr">&lt;/a>&lt;/h2>
-&lt;h2 id="optimisation-sous-contraintes-a-nameoptim_rl_wicstra">Optimisation sous contraintes: &lt;a name="optim_rl_wicstr">&lt;/a>&lt;/h2>
 &lt;hr>
 &lt;h1 id="optimisation-linéaire-sous-contraintes-a-nameoptim_lina">Optimisation linéaire sous contraintes: &lt;a name="optim_lin">&lt;/a>&lt;/h1>
 &lt;p>Une série d&amp;rsquo;exemples issus de la
@@ -60,8 +53,16 @@ $$&lt;/li>
 &lt;p>La solution optimale $\boldsymbol{x}^{*}$ au problème $(\mathcal{P})$ est donné par le point rouge.&lt;/p>
 &lt;h2 id="problèmes-de-minimisation">Problèmes de minimisation&lt;/h2>
 &lt;h3 id="approche-polyèdrale">Approche Polyèdrale&lt;/h3>
-&lt;p>&lt;em>TODO: mettre un lien vers l&amp;rsquo;algorithme du simplexe&lt;/em>&lt;/p>
-&lt;h3 id="approche-par-méthodes-des-flots-dans-un-graphe">Approche par méthodes des flots dans un graphe.&lt;/h3>
+&lt;!-- Faire un simplexe -->
+&lt;p>
+&lt;a href="https://mlatif.fr/fr/project/default_soon/">WIP&lt;/a>&lt;/p>
+&lt;hr>
+&lt;h1 id="optimisation-par-recherche-linéaire--a-nameoptim_rla">Optimisation par recherche linéaire: &lt;a name="optim_rl">&lt;/a>&lt;/h1>
+&lt;!-- Faire une ref vers le Nocedal -->
+&lt;p>
+&lt;a href="https://mlatif.fr/fr/project/default_soon/">WIP&lt;/a>&lt;/p>
+&lt;h2 id="optimisation-libre--a-nameoptim_rl_wocstra">Optimisation libre: &lt;a name="optim_rl_wocstr">&lt;/a>&lt;/h2>
+&lt;h2 id="optimisation-sous-contraintes-a-nameoptim_rl_wicstra">Optimisation sous contraintes: &lt;a name="optim_rl_wicstr">&lt;/a>&lt;/h2>
 &lt;hr>
 &lt;h1 id="simulations-de-lois-de-probabilité-et-convergence-des-variables-aléatoires-a-namesimu_probaa">Simulations de lois de probabilité et convergence des variables aléatoires: &lt;a name="simu_proba">&lt;/a>&lt;/h1>
 &lt;p>Comme indiqué dans le titre, cette section s&amp;rsquo;intéresse à la simulation de lois de probabilité. Mais on part déjà avec un problème, l&amp;rsquo;ordinateur est
@@ -125,7 +126,9 @@ V_hat = ci2*(f_ci') - E_hat^2;
 &lt;a href="https://fr.wikipedia.org/wiki/R%C3%A9duction_de_la_variance" target="_blank" rel="noopener">réduction de variance&lt;/a>, mais c&amp;rsquo;est pas au programme.&lt;/li>
 &lt;/ul>
 &lt;h2 id="le-théorème-central-limite">Le Théorème Central Limite&lt;/h2>
-&lt;p>&lt;em>Bon en gros, tout est normal&lt;/em>&lt;/p>
+&lt;!-- *Bon en gros, tout est normal* -->
+&lt;p>
+&lt;a href="https://mlatif.fr/fr/project/default_soon/">WIP&lt;/a>&lt;/p>
 &lt;h2 id="loi-forte-des-grands-nombres">Loi forte des grands nombres&lt;/h2>
 &lt;p>C&amp;rsquo;est un résultat de convergence assez puissant qui s&amp;rsquo;énonce comme suit:&lt;/p>
 &lt;blockquote>
