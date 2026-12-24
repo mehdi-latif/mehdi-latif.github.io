@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Positron range | Mehdi LATIF</title><link>https://mlatif.fr/en/tag/Positron-range/</link><atom:link href="https://mlatif.fr/en/tag/Positron-range/index.xml" rel="self" type="application/rss+xml"/><description>Positron range</description><generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en</language><lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0100</lastBuildDate><image><url>https://mlatif.fr/img/avatar.jpg</url><title>Positron range</title><link>https://mlatif.fr/en/tag/Positron-range/</link></image><item><title>Multi-class 3γ imaging: preparatory work and further developments</title><link>https://mlatif.fr/en/publication/note-travail-img3gmc/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0100</pubDate><guid>https://mlatif.fr/en/publication/note-travail-img3gmc/</guid><description>&lt;h2 id="about-this-document">About this document&lt;/h2>
+&lt;p>This working note, &lt;strong>written in French&lt;/strong>, addresses three-photon reconstruction with the XEMIS2 camera, using several classes of detected events.
+The current version of this working note covers:&lt;/p>
+&lt;ul>
+&lt;li>Positron range modeling and its implementation in the projection operators;&lt;/li>
+&lt;li>Taking positron range into account in multi-class reconstruction;&lt;/li>
+&lt;li>The mathematical derivation of the multi-class Fisher information matrix and its implementation in CASToR;&lt;/li>
+&lt;li>A study of the impact of the Compton screening truncation threshold.&lt;/li>
+&lt;/ul>
+&lt;p>This preliminary work lays the foundation for more advanced developments to be presented in upcoming scientific publications.&lt;/p>
+&lt;p>&lt;em>Version: December 24, 2026.&lt;/em>&lt;/p></description></item></channel></rss>
